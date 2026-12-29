@@ -242,5 +242,5 @@ w("llms.txt",f"""# {NAME}
 - [About]({DOMAIN}/about/)
 - [Contact and quotes]({DOMAIN}/contact/)
 """)
-w("CNAME.ready",DOMAIN.split("//")[1]+"\n"); w(".nojekyll","")
+w("CNAME",DOMAIN.split("//")[1]+"\n"); w(".nojekyll","")
 print(len(PAGES),"indexable pages; launch =",LAUNCH)
